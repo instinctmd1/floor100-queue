@@ -1,0 +1,62 @@
+{
+ "updated": "2026-11-29T21:15:55Z",
+ "channel": "floor100",
+ "instagram": {
+  "username": "floor100.story",
+  "name": "FLOOR 100 · Stick Figure Story",
+  "followers": 0,
+  "posts_count": 0,
+  "views_available": false,
+  "posts": []
+ },
+ "youtube": null,
+ "queue": [
+  {
+   "id": "the-chalk-p1",
+   "title": "Part 1/6 · FLOOR 100: THE CHALK",
+   "due": "2026-11-29T21:21:30Z",
+   "youtube": false
+  },
+  {
+   "id": "the-chalk-p2",
+   "title": "Part 2/6 · FLOOR 100: THE CHALK",
+   "due": "2026-11-30T01:07:51Z",
+   "youtube": false
+  },
+  {
+   "id": "the-chalk-p3",
+   "title": "Part 3/6 · FLOOR 100: THE CHALK",
+   "due": "2026-11-30T13:03:35Z",
+   "youtube": false
+  },
+  {
+   "id": "the-chalk-p4",
+   "title": "Part 4/6 · FLOOR 100: THE CHALK",
+   "due": "2026-12-01T01:00:50Z",
+   "youtube": false
+  },
+  {
+   "id": "the-chalk-p5",
+   "title": "Part 5/6 · FLOOR 100: THE CHALK",
+   "due": "2026-12-01T13:10:11Z",
+   "youtube": false
+  },
+  {
+   "id": "the-chalk-p6",
+   "title": "Part 6/6 · FLOOR 100: THE CHALK",
+   "due": "2026-12-02T01:06:35Z",
+   "youtube": false
+  }
+ ],
+ "paused": null,
+ "errors": [],
+ "history": [
+  {
+   "t": "2026-11-29T21:15:55Z",
+   "followers": 0,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 0
+  }
+ ]
+}
