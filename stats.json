@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:33:15Z",
+ "updated": "2026-11-30T19:34:35Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -49,13 +49,20 @@
     "title": "Tavi, nine, vanished mid-wave through a door | FLOOR 100: THE CHALK, Part 1",
     "link": "https://www.youtube.com/shorts/6_KQplFq8BE",
     "at": "2026-11-29T21:42:49Z",
-    "views": 32,
+    "views": 34,
     "likes": 0,
     "comments": 0
    }
   ]
  },
- "queue": [],
+ "queue": [
+  {
+   "id": "the-lit-floor-p1",
+   "title": "Part 1/3 · FLOOR 100: LIGHTS ON",
+   "due": "2026-12-01T01:00:50Z",
+   "youtube": true
+  }
+ ],
  "paused": null,
  "errors": [],
  "history": [
@@ -208,6 +215,13 @@
   },
   {
    "t": "2026-11-30T18:33:15Z",
+   "followers": 0,
+   "subscribers": 0,
+   "yt_views": 144,
+   "ig_likes": 4
+  },
+  {
+   "t": "2026-11-30T19:34:35Z",
    "followers": 0,
    "subscribers": 0,
    "yt_views": 144,
