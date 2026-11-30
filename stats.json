@@ -1,13 +1,22 @@
 {
- "updated": "2026-11-30T20:35:50Z",
+ "updated": "2026-11-30T21:34:31Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 0,
-  "posts_count": 2,
+  "posts_count": 3,
   "views_available": false,
   "posts": [
+   {
+    "id": "18133636744840886",
+    "title": "Part 1/3 · FLOOR 100: LIGHTS ON",
+    "link": "https://www.instagram.com/reel/DgYWjbRTSvK/",
+    "at": "2026-11-30T21:18:55Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18083257406398425",
     "title": "Part 2/6 · FLOOR 100: THE CHALK",
@@ -33,14 +42,23 @@
   "handle": "@floor100story",
   "subscribers": 0,
   "total_views": 144,
-  "videos_count": 2,
+  "videos_count": 3,
   "videos": [
+   {
+    "id": "B2bmTibnFEI",
+    "title": "In this tower, break one rule and you restart on Floor | FLOOR 100: LIGHTS ON, Part 1",
+    "link": "https://www.youtube.com/shorts/B2bmTibnFEI",
+    "at": "2026-11-30T21:19:19Z",
+    "views": 12,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "I2Pwsb7yCB8",
     "title": "Floor seven. Say one word, and you vanish | FLOOR 100: THE CHALK, Part 2",
     "link": "https://www.youtube.com/shorts/I2Pwsb7yCB8",
     "at": "2026-11-30T01:15:28Z",
-    "views": 116,
+    "views": 117,
     "likes": 2,
     "comments": 0
    },
@@ -57,15 +75,9 @@
  },
  "queue": [
   {
-   "id": "the-lit-floor-p1",
-   "title": "Part 1/3 · FLOOR 100: LIGHTS ON",
-   "due": "2026-12-01T01:00:50Z",
-   "youtube": true
-  },
-  {
    "id": "the-lit-floor-p2",
    "title": "Part 2/3 · FLOOR 100: LIGHTS ON",
-   "due": "2026-12-01T05:06:13Z",
+   "due": "2026-12-01T01:00:50Z",
    "youtube": true
   }
  ],
@@ -235,6 +247,13 @@
   },
   {
    "t": "2026-11-30T20:35:50Z",
+   "followers": 0,
+   "subscribers": 0,
+   "yt_views": 144,
+   "ig_likes": 4
+  },
+  {
+   "t": "2026-11-30T21:34:31Z",
    "followers": 0,
    "subscribers": 0,
    "yt_views": 144,
