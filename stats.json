@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:22:48Z",
+ "updated": "2026-11-30T08:24:05Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -40,7 +40,7 @@
     "title": "Floor seven. Say one word, and you vanish | FLOOR 100: THE CHALK, Part 2",
     "link": "https://www.youtube.com/shorts/I2Pwsb7yCB8",
     "at": "2026-11-30T01:15:28Z",
-    "views": 91,
+    "views": 115,
     "likes": 2,
     "comments": 0
    },
@@ -49,38 +49,13 @@
     "title": "Tavi, nine, vanished mid-wave through a door | FLOOR 100: THE CHALK, Part 1",
     "link": "https://www.youtube.com/shorts/6_KQplFq8BE",
     "at": "2026-11-29T21:42:49Z",
-    "views": 20,
+    "views": 22,
     "likes": 0,
     "comments": 0
    }
   ]
  },
- "queue": [
-  {
-   "id": "the-chalk-p3",
-   "title": "Part 3/6 · FLOOR 100: THE CHALK",
-   "due": "2026-11-30T13:03:35Z",
-   "youtube": true
-  },
-  {
-   "id": "the-chalk-p4",
-   "title": "Part 4/6 · FLOOR 100: THE CHALK",
-   "due": "2026-12-01T01:00:50Z",
-   "youtube": true
-  },
-  {
-   "id": "the-chalk-p5",
-   "title": "Part 5/6 · FLOOR 100: THE CHALK",
-   "due": "2026-12-01T13:10:11Z",
-   "youtube": true
-  },
-  {
-   "id": "the-chalk-p6",
-   "title": "Part 6/6 · FLOOR 100: THE CHALK",
-   "due": "2026-12-02T01:06:35Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [],
  "history": [
@@ -156,6 +131,13 @@
   },
   {
    "t": "2026-11-30T07:22:48Z",
+   "followers": 0,
+   "subscribers": 0,
+   "yt_views": 0,
+   "ig_likes": 4
+  },
+  {
+   "t": "2026-11-30T08:24:05Z",
    "followers": 0,
    "subscribers": 0,
    "yt_views": 0,
