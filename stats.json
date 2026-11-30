@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:34:35Z",
+ "updated": "2026-11-30T20:35:50Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -40,7 +40,7 @@
     "title": "Floor seven. Say one word, and you vanish | FLOOR 100: THE CHALK, Part 2",
     "link": "https://www.youtube.com/shorts/I2Pwsb7yCB8",
     "at": "2026-11-30T01:15:28Z",
-    "views": 117,
+    "views": 116,
     "likes": 2,
     "comments": 0
    },
@@ -60,6 +60,12 @@
    "id": "the-lit-floor-p1",
    "title": "Part 1/3 · FLOOR 100: LIGHTS ON",
    "due": "2026-12-01T01:00:50Z",
+   "youtube": true
+  },
+  {
+   "id": "the-lit-floor-p2",
+   "title": "Part 2/3 · FLOOR 100: LIGHTS ON",
+   "due": "2026-12-01T05:06:13Z",
    "youtube": true
   }
  ],
@@ -222,6 +228,13 @@
   },
   {
    "t": "2026-11-30T19:34:35Z",
+   "followers": 0,
+   "subscribers": 0,
+   "yt_views": 144,
+   "ig_likes": 4
+  },
+  {
+   "t": "2026-11-30T20:35:50Z",
    "followers": 0,
    "subscribers": 0,
    "yt_views": 144,
