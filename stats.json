@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:15:10Z",
+ "updated": "2026-11-30T02:16:35Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -13,7 +13,7 @@
     "title": "Part 2/6 · FLOOR 100: THE CHALK",
     "link": "https://www.instagram.com/reel/DgWMwNZhm4d/",
     "at": "2026-11-30T01:14:58Z",
-    "likes": 0,
+    "likes": 2,
     "comments": 0,
     "views": null
    },
@@ -33,8 +33,17 @@
   "handle": "@floor100story",
   "subscribers": 0,
   "total_views": 0,
-  "videos_count": 1,
+  "videos_count": 2,
   "videos": [
+   {
+    "id": "I2Pwsb7yCB8",
+    "title": "Floor seven. Say one word, and you vanish | FLOOR 100: THE CHALK, Part 2",
+    "link": "https://www.youtube.com/shorts/I2Pwsb7yCB8",
+    "at": "2026-11-30T01:15:28Z",
+    "views": 43,
+    "likes": 3,
+    "comments": 0
+   },
    {
     "id": "6_KQplFq8BE",
     "title": "Tavi, nine, vanished mid-wave through a door | FLOOR 100: THE CHALK, Part 1",
@@ -109,6 +118,13 @@
    "subscribers": 0,
    "yt_views": 0,
    "ig_likes": 1
+  },
+  {
+   "t": "2026-11-30T02:16:35Z",
+   "followers": 0,
+   "subscribers": 0,
+   "yt_views": 0,
+   "ig_likes": 3
   }
  ]
 }
