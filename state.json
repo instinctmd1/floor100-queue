@@ -1,16 +1,35 @@
 {
  "fails": {},
  "done": {
-  "the-lit-floor-p1": "18133636744840886",
-  "the-lit-floor-p2": "18137995456736162"
+  "the-lit-floor-p3": "17915929656481787"
  },
  "last": {
-  "id": "the-lit-floor-p2",
-  "media_id": "18137995456736162",
-  "at": "2026-12-01T01:08:50Z"
+  "id": "the-lit-floor-p3",
+  "media_id": "17915929656481787",
+  "at": "2026-12-01T13:18:03Z"
  },
  "yt": {
-  "pending": {},
+  "pending": {
+   "the-lit-floor-p3": {
+    "yt": {
+     "title": "Miko turns off the lamp that burned for three hundred | FLOOR 100: LIGHTS ON, Part 3",
+     "description": "You are on Floor 31 of 100, the lamp is off, and you have not been sent back.\n\nThe final part of FLOOR 100: LIGHTS ON. Subscribe for the next story.\nNew here? Start with Part 1 on this channel.\n\nWould you have kept holding the switch, or looked up? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#floor100 #stickman #animatedstory",
+     "tags": [
+      "floor100",
+      "lightson",
+      "stickman",
+      "animatedstory",
+      "whatwouldyoudo"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/e49b7bea29e44375.mp4",
+    "at": "2026-12-01T13:18:03Z"
+   }
+  },
   "fails": {},
   "sending": {},
   "done": {
