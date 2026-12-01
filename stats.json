@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:57:20Z",
+ "updated": "2026-12-01T19:58:41Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -59,7 +59,7 @@
   "title": "FLOOR 100",
   "handle": "@floor100story",
   "subscribers": 2,
-  "total_views": 152,
+  "total_views": 313,
   "videos_count": 5,
   "videos": [
    {
@@ -440,6 +440,13 @@
    "followers": 1,
    "subscribers": 2,
    "yt_views": 152,
+   "ig_likes": 10
+  },
+  {
+   "t": "2026-12-01T19:58:41Z",
+   "followers": 1,
+   "subscribers": 2,
+   "yt_views": 313,
    "ig_likes": 10
   }
  ]
