@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:40:34Z",
+ "updated": "2026-12-01T02:41:47Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -58,8 +58,8 @@
     "title": "Here's what happens if Miko catches Bram's falling | FLOOR 100: LIGHTS ON, Part 2",
     "link": "https://www.youtube.com/shorts/zh8BhiuDmg8",
     "at": "2026-12-01T01:10:16Z",
-    "views": 0,
-    "likes": 0,
+    "views": 8,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -76,7 +76,7 @@
     "title": "Floor seven. Say one word, and you vanish | FLOOR 100: THE CHALK, Part 2",
     "link": "https://www.youtube.com/shorts/I2Pwsb7yCB8",
     "at": "2026-11-30T01:15:28Z",
-    "views": 117,
+    "views": 119,
     "likes": 2,
     "comments": 0
    },
@@ -85,7 +85,7 @@
     "title": "Tavi, nine, vanished mid-wave through a door | FLOOR 100: THE CHALK, Part 1",
     "link": "https://www.youtube.com/shorts/6_KQplFq8BE",
     "at": "2026-11-29T21:42:49Z",
-    "views": 35,
+    "views": 36,
     "likes": 0,
     "comments": 0
    }
@@ -293,6 +293,13 @@
   },
   {
    "t": "2026-12-01T01:40:34Z",
+   "followers": 0,
+   "subscribers": 1,
+   "yt_views": 144,
+   "ig_likes": 6
+  },
+  {
+   "t": "2026-12-01T02:41:47Z",
    "followers": 0,
    "subscribers": 1,
    "yt_views": 144,
