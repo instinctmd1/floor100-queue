@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-01T20:54:31Z",
+ "updated": "2026-12-01T21:56:31Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 1,
-  "posts_count": 5,
+  "posts_count": 6,
   "views_available": false,
   "posts": [
+   {
+    "id": "18343409818279299",
+    "title": "Part 1/3 · FLOOR 100: PAPER BRIDGES",
+    "link": "https://www.instagram.com/reel/Dga6aALTxiC/",
+    "at": "2026-12-01T21:10:28Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "17915929656481787",
     "title": "Part 3/3 · FLOOR 100: LIGHTS ON",
@@ -60,14 +69,23 @@
   "handle": "@floor100story",
   "subscribers": 2,
   "total_views": 313,
-  "videos_count": 5,
+  "videos_count": 6,
   "videos": [
+   {
+    "id": "5bMYGOYIQiE",
+    "title": "In this world, your feet must never touch the ground | FLOOR 100: PAPER BRIDGES, Part 1",
+    "link": "https://www.youtube.com/shorts/5bMYGOYIQiE",
+    "at": "2026-12-01T21:10:59Z",
+    "views": 4,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "qHt1f7OjuBc",
     "title": "Miko turns off the lamp that burned for three hundred | FLOOR 100: LIGHTS ON, Part 3",
     "link": "https://www.youtube.com/shorts/qHt1f7OjuBc",
     "at": "2026-12-01T13:20:02Z",
-    "views": 43,
+    "views": 44,
     "likes": 1,
     "comments": 1
    },
@@ -85,7 +103,7 @@
     "title": "In this tower, break one rule and you restart on Floor | FLOOR 100: LIGHTS ON, Part 1",
     "link": "https://www.youtube.com/shorts/B2bmTibnFEI",
     "at": "2026-11-30T21:19:19Z",
-    "views": 146,
+    "views": 147,
     "likes": 4,
     "comments": 0
    },
@@ -109,14 +127,7 @@
    }
   ]
  },
- "queue": [
-  {
-   "id": "floor-100-paper-bridges-p1",
-   "title": "Part 1/3 · FLOOR 100: PAPER BRIDGES",
-   "due": "2026-12-01T21:04:29Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [],
  "history": [
@@ -451,6 +462,13 @@
   },
   {
    "t": "2026-12-01T20:54:31Z",
+   "followers": 1,
+   "subscribers": 2,
+   "yt_views": 313,
+   "ig_likes": 10
+  },
+  {
+   "t": "2026-12-01T21:56:31Z",
    "followers": 1,
    "subscribers": 2,
    "yt_views": 313,
