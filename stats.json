@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-01T00:38:08Z",
+ "updated": "2026-12-01T01:40:34Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 0,
-  "posts_count": 3,
+  "posts_count": 4,
   "views_available": false,
   "posts": [
+   {
+    "id": "18137995456736162",
+    "title": "Part 2/3 · FLOOR 100: LIGHTS ON",
+    "link": "https://www.instagram.com/reel/DgYw9xKSDpr/",
+    "at": "2026-12-01T01:09:41Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18133636744840886",
     "title": "Part 1/3 · FLOOR 100: LIGHTS ON",
@@ -42,8 +51,17 @@
   "handle": "@floor100story",
   "subscribers": 1,
   "total_views": 144,
-  "videos_count": 3,
+  "videos_count": 4,
   "videos": [
+   {
+    "id": "zh8BhiuDmg8",
+    "title": "Here's what happens if Miko catches Bram's falling | FLOOR 100: LIGHTS ON, Part 2",
+    "link": "https://www.youtube.com/shorts/zh8BhiuDmg8",
+    "at": "2026-12-01T01:10:16Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "B2bmTibnFEI",
     "title": "In this tower, break one rule and you restart on Floor | FLOOR 100: LIGHTS ON, Part 1",
@@ -73,14 +91,7 @@
    }
   ]
  },
- "queue": [
-  {
-   "id": "the-lit-floor-p2",
-   "title": "Part 2/3 · FLOOR 100: LIGHTS ON",
-   "due": "2026-12-01T01:00:50Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [],
  "history": [
@@ -275,6 +286,13 @@
   },
   {
    "t": "2026-12-01T00:38:08Z",
+   "followers": 0,
+   "subscribers": 1,
+   "yt_views": 144,
+   "ig_likes": 6
+  },
+  {
+   "t": "2026-12-01T01:40:34Z",
    "followers": 0,
    "subscribers": 1,
    "yt_views": 144,
