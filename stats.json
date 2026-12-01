@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:56:31Z",
+ "updated": "2026-12-01T22:57:49Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -76,7 +76,7 @@
     "title": "In this world, your feet must never touch the ground | FLOOR 100: PAPER BRIDGES, Part 1",
     "link": "https://www.youtube.com/shorts/5bMYGOYIQiE",
     "at": "2026-12-01T21:10:59Z",
-    "views": 4,
+    "views": 0,
     "likes": 0,
     "comments": 0
    },
@@ -469,6 +469,13 @@
   },
   {
    "t": "2026-12-01T21:56:31Z",
+   "followers": 1,
+   "subscribers": 2,
+   "yt_views": 313,
+   "ig_likes": 10
+  },
+  {
+   "t": "2026-12-01T22:57:49Z",
    "followers": 1,
    "subscribers": 2,
    "yt_views": 313,
