@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T05:37:52Z",
+ "updated": "2026-12-01T06:39:18Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
-  "followers": 0,
+  "followers": 1,
   "posts_count": 4,
   "views_available": false,
   "posts": [
@@ -13,7 +13,7 @@
     "title": "Part 2/3 · FLOOR 100: LIGHTS ON",
     "link": "https://www.instagram.com/reel/DgYw9xKSDpr/",
     "at": "2026-12-01T01:09:41Z",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "views": null
    },
@@ -22,7 +22,7 @@
     "title": "Part 1/3 · FLOOR 100: LIGHTS ON",
     "link": "https://www.instagram.com/reel/DgYWjbRTSvK/",
     "at": "2026-11-30T21:18:55Z",
-    "likes": 2,
+    "likes": 3,
     "comments": 1,
     "views": null
    },
@@ -31,7 +31,7 @@
     "title": "Part 2/6 · FLOOR 100: THE CHALK",
     "link": "https://www.instagram.com/reel/DgWMwNZhm4d/",
     "at": "2026-11-30T01:14:58Z",
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
     "views": null
    },
@@ -40,7 +40,7 @@
     "title": "Part 1/6 · FLOOR 100: THE CHALK",
     "link": "https://www.instagram.com/reel/DgVyMzivu2k/",
     "at": "2026-11-29T21:23:01Z",
-    "likes": 1,
+    "likes": 2,
     "comments": 0,
     "views": null
    }
@@ -49,8 +49,8 @@
  "youtube": {
   "title": "FLOOR 100",
   "handle": "@floor100story",
-  "subscribers": 1,
-  "total_views": 144,
+  "subscribers": 2,
+  "total_views": 152,
   "videos_count": 4,
   "videos": [
    {
@@ -58,8 +58,8 @@
     "title": "Here's what happens if Miko catches Bram's falling | FLOOR 100: LIGHTS ON, Part 2",
     "link": "https://www.youtube.com/shorts/zh8BhiuDmg8",
     "at": "2026-12-01T01:10:16Z",
-    "views": 8,
-    "likes": 1,
+    "views": 14,
+    "likes": 2,
     "comments": 0
    },
    {
@@ -67,8 +67,8 @@
     "title": "In this tower, break one rule and you restart on Floor | FLOOR 100: LIGHTS ON, Part 1",
     "link": "https://www.youtube.com/shorts/B2bmTibnFEI",
     "at": "2026-11-30T21:19:19Z",
-    "views": 112,
-    "likes": 3,
+    "views": 114,
+    "likes": 4,
     "comments": 0
    },
    {
@@ -76,8 +76,8 @@
     "title": "Floor seven. Say one word, and you vanish | FLOOR 100: THE CHALK, Part 2",
     "link": "https://www.youtube.com/shorts/I2Pwsb7yCB8",
     "at": "2026-11-30T01:15:28Z",
-    "views": 119,
-    "likes": 2,
+    "views": 120,
+    "likes": 3,
     "comments": 0
    },
    {
@@ -85,8 +85,8 @@
     "title": "Tavi, nine, vanished mid-wave through a door | FLOOR 100: THE CHALK, Part 1",
     "link": "https://www.youtube.com/shorts/6_KQplFq8BE",
     "at": "2026-11-29T21:42:49Z",
-    "views": 39,
-    "likes": 0,
+    "views": 41,
+    "likes": 1,
     "comments": 0
    }
   ]
@@ -325,6 +325,13 @@
    "subscribers": 1,
    "yt_views": 144,
    "ig_likes": 6
+  },
+  {
+   "t": "2026-12-01T06:39:18Z",
+   "followers": 1,
+   "subscribers": 2,
+   "yt_views": 152,
+   "ig_likes": 10
   }
  ]
 }
