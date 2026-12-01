@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-01T12:47:20Z",
+ "updated": "2026-12-01T13:50:01Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 1,
-  "posts_count": 4,
+  "posts_count": 5,
   "views_available": false,
   "posts": [
+   {
+    "id": "17915929656481787",
+    "title": "Part 3/3 · FLOOR 100: LIGHTS ON",
+    "link": "https://www.instagram.com/reel/DgaEcukT-mt/",
+    "at": "2026-12-01T13:19:12Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18137995456736162",
     "title": "Part 2/3 · FLOOR 100: LIGHTS ON",
@@ -51,8 +60,17 @@
   "handle": "@floor100story",
   "subscribers": 2,
   "total_views": 152,
-  "videos_count": 4,
+  "videos_count": 5,
   "videos": [
+   {
+    "id": "qHt1f7OjuBc",
+    "title": "Miko turns off the lamp that burned for three hundred | FLOOR 100: LIGHTS ON, Part 3",
+    "link": "https://www.youtube.com/shorts/qHt1f7OjuBc",
+    "at": "2026-12-01T13:20:02Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "zh8BhiuDmg8",
     "title": "Here's what happens if Miko catches Bram's falling | FLOOR 100: LIGHTS ON, Part 2",
@@ -370,6 +388,13 @@
   },
   {
    "t": "2026-12-01T12:47:20Z",
+   "followers": 1,
+   "subscribers": 2,
+   "yt_views": 152,
+   "ig_likes": 10
+  },
+  {
+   "t": "2026-12-01T13:50:01Z",
    "followers": 1,
    "subscribers": 2,
    "yt_views": 152,
