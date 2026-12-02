@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:06:39Z",
+ "updated": "2026-12-02T07:07:50Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -68,7 +68,7 @@
   "title": "FLOOR 100",
   "handle": "@floor100story",
   "subscribers": 2,
-  "total_views": 313,
+  "total_views": 399,
   "videos_count": 6,
   "videos": [
    {
@@ -103,7 +103,7 @@
     "title": "In this tower, break one rule and you restart on Floor | FLOOR 100: LIGHTS ON, Part 1",
     "link": "https://www.youtube.com/shorts/B2bmTibnFEI",
     "at": "2026-11-30T21:19:19Z",
-    "views": 156,
+    "views": 155,
     "likes": 4,
     "comments": 0
    },
@@ -528,6 +528,13 @@
    "followers": 1,
    "subscribers": 2,
    "yt_views": 313,
+   "ig_likes": 11
+  },
+  {
+   "t": "2026-12-02T07:07:50Z",
+   "followers": 1,
+   "subscribers": 2,
+   "yt_views": 399,
    "ig_likes": 11
   }
  ]
