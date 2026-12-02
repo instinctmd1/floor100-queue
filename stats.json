@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:18:15Z",
+ "updated": "2026-12-02T16:19:33Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -76,7 +76,7 @@
     "title": "In this world, your feet must never touch the ground | FLOOR 100: PAPER BRIDGES, Part 1",
     "link": "https://www.youtube.com/shorts/5bMYGOYIQiE",
     "at": "2026-12-01T21:10:59Z",
-    "views": 96,
+    "views": 94,
     "likes": 3,
     "comments": 0
    },
@@ -94,7 +94,7 @@
     "title": "Here's what happens if Miko catches Bram's falling | FLOOR 100: LIGHTS ON, Part 2",
     "link": "https://www.youtube.com/shorts/zh8BhiuDmg8",
     "at": "2026-12-01T01:10:16Z",
-    "views": 41,
+    "views": 39,
     "likes": 2,
     "comments": 0
    },
@@ -588,6 +588,13 @@
   },
   {
    "t": "2026-12-02T15:18:15Z",
+   "followers": 1,
+   "subscribers": 2,
+   "yt_views": 399,
+   "ig_likes": 11
+  },
+  {
+   "t": "2026-12-02T16:19:33Z",
    "followers": 1,
    "subscribers": 2,
    "yt_views": 399,
