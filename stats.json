@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:38:26Z",
+ "updated": "2026-12-03T11:39:43Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -68,7 +68,7 @@
   "title": "FLOOR 100",
   "handle": "@floor100story",
   "subscribers": 2,
-  "total_views": 515,
+  "total_views": 545,
   "videos_count": 6,
   "videos": [
    {
@@ -76,7 +76,7 @@
     "title": "In this world, your feet must never touch the ground | FLOOR 100: PAPER BRIDGES, Part 1",
     "link": "https://www.youtube.com/shorts/5bMYGOYIQiE",
     "at": "2026-12-01T21:10:59Z",
-    "views": 96,
+    "views": 97,
     "likes": 3,
     "comments": 0
    },
@@ -85,7 +85,7 @@
     "title": "Miko turns off the lamp that burned for three hundred | FLOOR 100: LIGHTS ON, Part 3",
     "link": "https://www.youtube.com/shorts/qHt1f7OjuBc",
     "at": "2026-12-01T13:20:02Z",
-    "views": 57,
+    "views": 58,
     "likes": 1,
     "comments": 1
    },
@@ -724,6 +724,13 @@
    "followers": 1,
    "subscribers": 2,
    "yt_views": 515,
+   "ig_likes": 11
+  },
+  {
+   "t": "2026-12-03T11:39:43Z",
+   "followers": 1,
+   "subscribers": 2,
+   "yt_views": 545,
    "ig_likes": 11
   }
  ]
