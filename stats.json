@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-04T00:57:10Z",
+ "updated": "2026-12-04T02:01:49Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 1,
-  "posts_count": 7,
+  "posts_count": 8,
   "views_available": false,
   "posts": [
+   {
+    "id": "18092421269543132",
+    "title": "Part 3/3 · FLOOR 100: PAPER BRIDGES",
+    "link": "https://www.instagram.com/reel/DgggBRmhFdH/",
+    "at": "2026-12-04T01:15:33Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18150647152576769",
     "title": "Part 2/3 · FLOOR 100: PAPER BRIDGES",
@@ -78,14 +87,23 @@
   "handle": "@floor100story",
   "subscribers": 3,
   "total_views": 554,
-  "videos_count": 7,
+  "videos_count": 8,
   "videos": [
+   {
+    "id": "FPV-BVFLZgo",
+    "title": "Someone on Floor Thirty-Four draws fake signs to drop | FLOOR 100: PAPER BRIDGES, Part 3",
+    "link": "https://www.youtube.com/shorts/FPV-BVFLZgo",
+    "at": "2026-12-04T01:16:11Z",
+    "views": 115,
+    "likes": 2,
+    "comments": 0
+   },
    {
     "id": "etW9qeoddhA",
     "title": "Miko walks on his brother's words. If he stops, he | FLOOR 100: PAPER BRIDGES, Part 2",
     "link": "https://www.youtube.com/shorts/etW9qeoddhA",
     "at": "2026-12-03T21:22:37Z",
-    "views": 123,
+    "views": 124,
     "likes": 1,
     "comments": 0
    },
@@ -145,14 +163,7 @@
    }
   ]
  },
- "queue": [
-  {
-   "id": "floor-100-paper-bridges-p3",
-   "title": "Part 3/3 · FLOOR 100: PAPER BRIDGES",
-   "due": "2026-12-04T01:11:27Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [],
  "history": [
@@ -844,6 +855,13 @@
   },
   {
    "t": "2026-12-04T00:57:10Z",
+   "followers": 1,
+   "subscribers": 3,
+   "yt_views": 554,
+   "ig_likes": 11
+  },
+  {
+   "t": "2026-12-04T02:01:49Z",
    "followers": 1,
    "subscribers": 3,
    "yt_views": 554,
