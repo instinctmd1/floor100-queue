@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:04:26Z",
+ "updated": "2026-12-04T05:05:32Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -103,7 +103,7 @@
     "title": "Miko walks on his brother's words. If he stops, he | FLOOR 100: PAPER BRIDGES, Part 2",
     "link": "https://www.youtube.com/shorts/etW9qeoddhA",
     "at": "2026-12-03T21:22:37Z",
-    "views": 124,
+    "views": 138,
     "likes": 1,
     "comments": 0
    },
@@ -163,7 +163,14 @@
    }
   ]
  },
- "queue": [],
+ "queue": [
+  {
+   "id": "the-quiet-floor-p1",
+   "title": "Part 1/3 · THE QUIET FLOOR",
+   "due": "2026-12-04T05:08:52Z",
+   "youtube": true
+  }
+ ],
  "paused": null,
  "errors": [],
  "history": [
@@ -876,6 +883,13 @@
   },
   {
    "t": "2026-12-04T04:04:26Z",
+   "followers": 1,
+   "subscribers": 3,
+   "yt_views": 554,
+   "ig_likes": 11
+  },
+  {
+   "t": "2026-12-04T05:05:32Z",
    "followers": 1,
    "subscribers": 3,
    "yt_views": 554,
