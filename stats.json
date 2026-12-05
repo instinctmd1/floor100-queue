@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:22:53Z",
+ "updated": "2026-12-05T06:23:58Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -95,7 +95,7 @@
   "title": "FLOOR 100",
   "handle": "@floor100story",
   "subscribers": 3,
-  "total_views": 1023,
+  "total_views": 1088,
   "videos_count": 9,
   "videos": [
    {
@@ -103,7 +103,7 @@
     "title": "In this tower, break a floor's rule and you start again | FLOOR 100: THE QUIET FLOOR, Part 1",
     "link": "https://www.youtube.com/shorts/COwPSyI7zx8",
     "at": "2026-12-04T05:22:29Z",
-    "views": 238,
+    "views": 239,
     "likes": 6,
     "comments": 0
    },
@@ -112,7 +112,7 @@
     "title": "Someone on Floor Thirty-Four draws fake signs to drop | FLOOR 100: PAPER BRIDGES, Part 3",
     "link": "https://www.youtube.com/shorts/FPV-BVFLZgo",
     "at": "2026-12-04T01:16:11Z",
-    "views": 148,
+    "views": 145,
     "likes": 2,
     "comments": 0
    },
@@ -1072,6 +1072,13 @@
    "followers": 1,
    "subscribers": 3,
    "yt_views": 1023,
+   "ig_likes": 14
+  },
+  {
+   "t": "2026-12-05T06:23:58Z",
+   "followers": 1,
+   "subscribers": 3,
+   "yt_views": 1088,
    "ig_likes": 14
   }
  ]
