@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:34:17Z",
+ "updated": "2026-12-05T13:35:22Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -181,7 +181,14 @@
    }
   ]
  },
- "queue": [],
+ "queue": [
+  {
+   "id": "the-quiet-floor-p2",
+   "title": "Part 2/3 · FLOOR 100: THE QUIET FLOOR",
+   "due": "2026-12-05T17:00:18Z",
+   "youtube": true
+  }
+ ],
  "paused": null,
  "errors": [],
  "history": [
@@ -1118,6 +1125,13 @@
   },
   {
    "t": "2026-12-05T12:34:17Z",
+   "followers": 1,
+   "subscribers": 3,
+   "yt_views": 1088,
+   "ig_likes": 14
+  },
+  {
+   "t": "2026-12-05T13:35:22Z",
    "followers": 1,
    "subscribers": 3,
    "yt_views": 1088,
