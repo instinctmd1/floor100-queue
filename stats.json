@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-06T20:57:41Z",
+ "updated": "2026-12-06T21:59:55Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 1,
-  "posts_count": 10,
+  "posts_count": 11,
   "views_available": false,
   "posts": [
+   {
+    "id": "17912650101328856",
+    "title": "Part 3/3 · FLOOR 100: THE QUIET FLOOR",
+    "link": "https://www.instagram.com/reel/DgnyvWxhYHs/",
+    "at": "2026-12-06T21:13:50Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18104257346411336",
     "title": "Part 2/3 · FLOOR 100: THE QUIET FLOOR",
@@ -199,16 +208,11 @@
    }
   ]
  },
- "queue": [
-  {
-   "id": "the-quiet-floor-p3",
-   "title": "Part 3/3 · FLOOR 100: THE QUIET FLOOR",
-   "due": "2026-12-06T21:00:05Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
- "errors": [],
+ "errors": [
+  "YouTube numbers could not be read this hour."
+ ],
  "history": [
   {
    "t": "2026-11-29T21:15:55Z",
@@ -1367,6 +1371,13 @@
   },
   {
    "t": "2026-12-06T20:57:41Z",
+   "followers": 1,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 14
+  },
+  {
+   "t": "2026-12-06T21:59:55Z",
    "followers": 1,
    "subscribers": 4,
    "yt_views": 2155,
