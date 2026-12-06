@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:50:01Z",
+ "updated": "2026-12-06T09:51:07Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -112,7 +112,7 @@
     "title": "In this tower, one spoken word sends you back to Floor | FLOOR 100: THE QUIET FLOOR, Part 2",
     "link": "https://www.youtube.com/shorts/bV3rkzOFE70",
     "at": "2026-12-05T17:10:59Z",
-    "views": 990,
+    "views": 994,
     "likes": 9,
     "comments": 0
    },
@@ -121,7 +121,7 @@
     "title": "In this tower, break a floor's rule and you start again | FLOOR 100: THE QUIET FLOOR, Part 1",
     "link": "https://www.youtube.com/shorts/COwPSyI7zx8",
     "at": "2026-12-04T05:22:29Z",
-    "views": 274,
+    "views": 272,
     "likes": 7,
     "comments": 0
    },
@@ -193,7 +193,7 @@
     "title": "Tavi, nine, vanished mid-wave through a door | FLOOR 100: THE CHALK, Part 1",
     "link": "https://www.youtube.com/shorts/6_KQplFq8BE",
     "at": "2026-11-29T21:42:49Z",
-    "views": 55,
+    "views": 56,
     "likes": 2,
     "comments": 0
    }
@@ -1276,6 +1276,13 @@
   },
   {
    "t": "2026-12-06T08:50:01Z",
+   "followers": 1,
+   "subscribers": 4,
+   "yt_views": 2110,
+   "ig_likes": 14
+  },
+  {
+   "t": "2026-12-06T09:51:07Z",
    "followers": 1,
    "subscribers": 4,
    "yt_views": 2110,
