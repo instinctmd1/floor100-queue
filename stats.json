@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:55:33Z",
+ "updated": "2026-12-06T19:56:36Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -112,7 +112,7 @@
     "title": "In this tower, one spoken word sends you back to Floor | FLOOR 100: THE QUIET FLOOR, Part 2",
     "link": "https://www.youtube.com/shorts/bV3rkzOFE70",
     "at": "2026-12-05T17:10:59Z",
-    "views": 999,
+    "views": 995,
     "likes": 9,
     "comments": 0
    },
@@ -199,7 +199,14 @@
    }
   ]
  },
- "queue": [],
+ "queue": [
+  {
+   "id": "the-quiet-floor-p3",
+   "title": "Part 3/3 · FLOOR 100: THE QUIET FLOOR",
+   "due": "2026-12-06T21:00:05Z",
+   "youtube": true
+  }
+ ],
  "paused": null,
  "errors": [],
  "history": [
@@ -1346,6 +1353,13 @@
   },
   {
    "t": "2026-12-06T18:55:33Z",
+   "followers": 1,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 14
+  },
+  {
+   "t": "2026-12-06T19:56:36Z",
    "followers": 1,
    "subscribers": 4,
    "yt_views": 2155,
