@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:59:01Z",
+ "updated": "2026-12-07T08:00:08Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -213,6 +213,12 @@
    "id": "floor-100-one-seat-short-p1",
    "title": "Part 1/3 · FLOOR 100: ONE SEAT SHORT",
    "due": "2026-12-07T09:03:47Z",
+   "youtube": true
+  },
+  {
+   "id": "floor-100-one-seat-short-p2",
+   "title": "Part 2/3 · FLOOR 100: ONE SEAT SHORT",
+   "due": "2026-12-07T13:08:54Z",
    "youtube": true
   }
  ],
@@ -1448,6 +1454,13 @@
   },
   {
    "t": "2026-12-07T06:59:01Z",
+   "followers": 1,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 14
+  },
+  {
+   "t": "2026-12-07T08:00:08Z",
    "followers": 1,
    "subscribers": 4,
    "yt_views": 2155,
