@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-07T13:07:51Z",
+ "updated": "2026-12-07T14:11:06Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 1,
-  "posts_count": 12,
+  "posts_count": 13,
   "views_available": false,
   "posts": [
+   {
+    "id": "18654136516039713",
+    "title": "Part 2/3 · FLOOR 100: ONE SEAT SHORT",
+    "link": "https://www.instagram.com/reel/Dgph3U8hLwj/",
+    "at": "2026-12-07T13:24:49Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "17914787346571022",
     "title": "Part 1/3 · FLOOR 100: ONE SEAT SHORT",
@@ -218,12 +227,6 @@
   ]
  },
  "queue": [
-  {
-   "id": "floor-100-one-seat-short-p2",
-   "title": "Part 2/3 · FLOOR 100: ONE SEAT SHORT",
-   "due": "2026-12-07T13:08:54Z",
-   "youtube": true
-  },
   {
    "id": "floor-100-one-seat-short-p3",
    "title": "Part 3/3 · FLOOR 100: ONE SEAT SHORT",
@@ -1505,6 +1508,13 @@
   },
   {
    "t": "2026-12-07T13:07:51Z",
+   "followers": 1,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 18
+  },
+  {
+   "t": "2026-12-07T14:11:06Z",
    "followers": 1,
    "subscribers": 4,
    "yt_views": 2155,
