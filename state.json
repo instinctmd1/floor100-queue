@@ -1,13 +1,12 @@
 {
  "fails": {},
  "done": {
-  "floor-100-one-seat-short-p2": "18654136516039713",
-  "floor-100-one-seat-short-p3": "17920616493537390"
+  "the-borrowed-stairs-p1": "18352272634271213"
  },
  "last": {
-  "id": "floor-100-one-seat-short-p3",
-  "media_id": "17920616493537390",
-  "at": "2026-12-07T17:16:07Z"
+  "id": "the-borrowed-stairs-p1",
+  "media_id": "18352272634271213",
+  "at": "2026-12-08T04:40:10Z"
  },
  "yt": {
   "pending": {
@@ -67,6 +66,25 @@
     },
     "file": "v/9f1f193eeceb45d0.mp4",
     "at": "2026-12-07T17:16:07Z"
+   },
+   "the-borrowed-stairs-p1": {
+    "yt": {
+     "title": "In this tower, every step up is taken from someone | FLOOR 100: BORROWED STAIRS, Part 1",
+     "description": "You are on Floor 12 of 100, and each of the 10 steps up takes a floor from someone below.\n\nPart 1 of 3 in FLOOR 100: BORROWED STAIRS. Part 2 is next on this channel. Subscribe so you do not miss it.\n\nWhat should Miko do, and why? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#floor100 #stickman #animatedstory",
+     "tags": [
+      "floor100",
+      "borrowedstairs",
+      "stickman",
+      "animatedstory",
+      "whatwouldyoudo"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/b9986543be9f40d9.mp4",
+    "at": "2026-12-08T04:40:10Z"
    }
   },
   "fails": {},
