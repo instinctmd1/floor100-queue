@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-08T16:02:29Z",
+ "updated": "2026-12-09T01:49:53Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 1,
-  "posts_count": 16,
+  "posts_count": 17,
   "views_available": false,
   "posts": [
+   {
+    "id": "18128680894713886",
+    "title": "Part 3/3 · FLOOR 100: BORROWED STAIRS",
+    "link": "https://www.instagram.com/reel/Dgtb5i5ORSq/",
+    "at": "2026-12-09T01:49:42Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "17872998354662001",
     "title": "Part 2/3 · FLOOR 100: BORROWED STAIRS",
@@ -253,14 +262,7 @@
    }
   ]
  },
- "queue": [
-  {
-   "id": "the-borrowed-stairs-p3",
-   "title": "Part 3/3 · FLOOR 100: BORROWED STAIRS",
-   "due": "2026-12-08T09:04:36Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [
   "YouTube numbers could not be read this hour."
@@ -1584,6 +1586,13 @@
   },
   {
    "t": "2026-12-08T16:02:29Z",
+   "followers": 1,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 22
+  },
+  {
+   "t": "2026-12-09T01:49:53Z",
    "followers": 1,
    "subscribers": 4,
    "yt_views": 2155,
