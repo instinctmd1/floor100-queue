@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-15T02:58:54Z",
+ "updated": "2026-12-15T04:01:30Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 1,
-  "posts_count": 17,
+  "posts_count": 18,
   "views_available": false,
   "posts": [
+   {
+    "id": "18078139166787673",
+    "title": "In this tower, every floor has a keeper. I have lost 99 fights. That is my power.",
+    "link": "https://www.instagram.com/reel/Dg9Cc3ZMxvW/",
+    "at": "2026-12-15T03:15:09Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18128680894713886",
     "title": "Part 3/3 · FLOOR 100: BORROWED STAIRS",
@@ -263,12 +272,6 @@
   ]
  },
  "queue": [
-  {
-   "id": "climb-ep1-p1",
-   "title": "In this tower, every floor has a keeper. I have lost 99 fights. That is my power.",
-   "due": "2026-12-15T03:02:50Z",
-   "youtube": true
-  },
   {
    "id": "climb-ep2-p1",
    "title": "In this tower, your power floats over your head. Mine has been 3 my whole life. Tonight it",
@@ -1696,6 +1699,13 @@
   },
   {
    "t": "2026-12-15T02:58:54Z",
+   "followers": 1,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 23
+  },
+  {
+   "t": "2026-12-15T04:01:30Z",
    "followers": 1,
    "subscribers": 4,
    "yt_views": 2155,
