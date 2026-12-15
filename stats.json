@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:03:07Z",
+ "updated": "2026-12-15T00:55:48Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -264,9 +264,21 @@
  },
  "queue": [
   {
-   "id": "floor-100-ahead-of-me-p1",
-   "title": "Part 1/3 · FLOOR 100: AHEAD OF ME",
-   "due": "2026-12-09T09:07:43Z",
+   "id": "climb-ep1-p1",
+   "title": "In this tower, every floor has a keeper. I have lost 99 fights. That is my power.",
+   "due": "2026-12-15T03:02:50Z",
+   "youtube": true
+  },
+  {
+   "id": "climb-ep2-p1",
+   "title": "In this tower, your power floats over your head. Mine has been 3 my whole life. Tonight it",
+   "due": "2026-12-16T03:03:01Z",
+   "youtube": true
+  },
+  {
+   "id": "climb-ep3-p1",
+   "title": "In this tower, your power floats over your head. Mine is 3. Hers is 600,000. She is beggin",
+   "due": "2026-12-17T03:08:34Z",
    "youtube": true
   }
  ],
@@ -1663,6 +1675,13 @@
   },
   {
    "t": "2026-12-14T11:03:07Z",
+   "followers": 1,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 23
+  },
+  {
+   "t": "2026-12-15T00:55:48Z",
    "followers": 1,
    "subscribers": 4,
    "yt_views": 2155,
