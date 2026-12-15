@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:08:46Z",
+ "updated": "2026-12-15T13:10:32Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -13,7 +13,7 @@
     "title": "In this tower, every floor has a keeper. I have lost 99 fights. That is my power.",
     "link": "https://www.instagram.com/reel/Dg9Cc3ZMxvW/",
     "at": "2026-12-15T03:15:09Z",
-    "likes": 10,
+    "likes": 11,
     "comments": 0,
     "views": null
    },
@@ -1766,6 +1766,13 @@
    "subscribers": 4,
    "yt_views": 2155,
    "ig_likes": 33
+  },
+  {
+   "t": "2026-12-15T13:10:32Z",
+   "followers": 2,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 34
   }
  ]
 }
