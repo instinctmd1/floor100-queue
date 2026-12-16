@@ -1,12 +1,13 @@
 {
  "fails": {},
  "done": {
-  "climb-ep1-p1": "18078139166787673"
+  "climb-ep1-p1": "18078139166787673",
+  "climb-ep2-p1": "18141736990632968"
  },
  "last": {
-  "id": "climb-ep1-p1",
-  "media_id": "18078139166787673",
-  "at": "2026-12-15T03:14:17Z"
+  "id": "climb-ep2-p1",
+  "media_id": "18141736990632968",
+  "at": "2026-12-16T03:17:50Z"
  },
  "yt": {
   "pending": {
@@ -27,6 +28,24 @@
     },
     "file": "v/e71dd11df7584583.mp4",
     "at": "2026-12-15T03:14:17Z"
+   },
+   "climb-ep2-p1": {
+    "yt": {
+     "title": "My power has been three my whole life. Tonight it says | FLOOR 100: EPISODE 2",
+     "description": "FLOOR 100 \u00b7 Episode 2 \u00b7 The Mirror\n\nA complete episode. The next one is on this channel soon. Subscribe so it finds you.\n\nWhat would you do: hide, fight her, or keep climbing? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#floor100 #theclimb #towerstory",
+     "tags": [
+      "floor100",
+      "theclimb",
+      "towerstory",
+      "animatedstory"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/38e7843594e34528.mp4",
+    "at": "2026-12-16T03:17:50Z"
    }
   },
   "fails": {},
