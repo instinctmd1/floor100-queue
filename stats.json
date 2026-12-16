@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:25:51Z",
+ "updated": "2026-12-16T05:27:20Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -13,7 +13,7 @@
     "title": "In this tower, your power floats over your head. Mine has been 3 my whole life. Tonight it",
     "link": "https://www.instagram.com/reel/Dg_nr7UhisT/",
     "at": "2026-12-16T03:19:00Z",
-    "likes": 4,
+    "likes": 9,
     "comments": 0,
     "views": null
    },
@@ -40,7 +40,7 @@
     "title": "Part 2/3 · FLOOR 100: BORROWED STAIRS",
     "link": "https://www.instagram.com/reel/DgsYqLoxG-H/",
     "at": "2026-12-08T16:02:15Z",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "views": null
    },
@@ -1881,6 +1881,13 @@
    "subscribers": 4,
    "yt_views": 2155,
    "ig_likes": 44
+  },
+  {
+   "t": "2026-12-16T05:27:20Z",
+   "followers": 2,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 50
   }
  ]
 }
