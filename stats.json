@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-16T02:31:42Z",
+ "updated": "2026-12-16T03:34:40Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 2,
-  "posts_count": 18,
+  "posts_count": 19,
   "views_available": false,
   "posts": [
+   {
+    "id": "18141736990632968",
+    "title": "In this tower, your power floats over your head. Mine has been 3 my whole life. Tonight it",
+    "link": "https://www.instagram.com/reel/Dg_nr7UhisT/",
+    "at": "2026-12-16T03:19:00Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18078139166787673",
     "title": "In this tower, every floor has a keeper. I have lost 99 fights. That is my power.",
@@ -272,12 +281,6 @@
   ]
  },
  "queue": [
-  {
-   "id": "climb-ep2-p1",
-   "title": "In this tower, your power floats over your head. Mine has been 3 my whole life. Tonight it",
-   "due": "2026-12-16T03:03:01Z",
-   "youtube": true
-  },
   {
    "id": "climb-ep3-p1",
    "title": "In this tower, your power floats over your head. Mine is 3. Hers is 600,000. She is beggin",
@@ -1860,6 +1863,13 @@
   },
   {
    "t": "2026-12-16T02:31:42Z",
+   "followers": 2,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 40
+  },
+  {
+   "t": "2026-12-16T03:34:40Z",
    "followers": 2,
    "subscribers": 4,
    "yt_views": 2155,
