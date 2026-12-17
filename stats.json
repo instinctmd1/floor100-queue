@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:41:17Z",
+ "updated": "2026-12-17T04:42:52Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -13,7 +13,7 @@
     "title": "In this tower, your power floats over your head. Mine is 3. Hers is 600,000. She is beggin",
     "link": "https://www.instagram.com/reel/DhCLbnYv_TE/",
     "at": "2026-12-17T03:09:48Z",
-    "likes": 0,
+    "likes": 3,
     "comments": 0,
     "views": null
    },
@@ -2044,6 +2044,13 @@
    "subscribers": 4,
    "yt_views": 2155,
    "ig_likes": 61
+  },
+  {
+   "t": "2026-12-17T04:42:52Z",
+   "followers": 2,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 64
   }
  ]
 }
