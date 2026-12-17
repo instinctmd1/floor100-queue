@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-17T02:47:21Z",
+ "updated": "2026-12-17T03:41:17Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
   "name": "FLOOR 100 · Stick Figure Story",
   "followers": 2,
-  "posts_count": 19,
+  "posts_count": 20,
   "views_available": false,
   "posts": [
+   {
+    "id": "18491057392112196",
+    "title": "In this tower, your power floats over your head. Mine is 3. Hers is 600,000. She is beggin",
+    "link": "https://www.instagram.com/reel/DhCLbnYv_TE/",
+    "at": "2026-12-17T03:09:48Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18141736990632968",
     "title": "In this tower, your power floats over your head. Mine has been 3 my whole life. Tonight it",
@@ -280,14 +289,7 @@
    }
   ]
  },
- "queue": [
-  {
-   "id": "climb-ep3-p1",
-   "title": "In this tower, your power floats over your head. Mine is 3. Hers is 600,000. She is beggin",
-   "due": "2026-12-17T03:08:34Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [
   "YouTube numbers could not be read this hour."
@@ -2031,6 +2033,13 @@
   },
   {
    "t": "2026-12-17T02:47:21Z",
+   "followers": 2,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 61
+  },
+  {
+   "t": "2026-12-17T03:41:17Z",
    "followers": 2,
    "subscribers": 4,
    "yt_views": 2155,
