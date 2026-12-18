@@ -12,24 +12,6 @@
  },
  "yt": {
   "pending": {
-   "climb-ep1-p1": {
-    "yt": {
-     "title": "I have lost ninety-nine fights. That is exactly why | FLOOR 100: EPISODE 1",
-     "description": "FLOOR 100 \u00b7 Episode 1 \u00b7 99 losses\n\nA complete episode. The next one is on this channel soon. Subscribe so it finds you.\n\nWhat would you do: keep climbing, turn back, or ask the keeper for help? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#floor100 #theclimb #towerstory",
-     "tags": [
-      "floor100",
-      "theclimb",
-      "towerstory",
-      "animatedstory"
-     ],
-     "category": "24",
-     "privacy": "public",
-     "made_for_kids": false,
-     "max_per_day": 6
-    },
-    "file": "v/e71dd11df7584583.mp4",
-    "at": "2026-12-15T03:14:17Z"
-   },
    "climb-ep2-p1": {
     "yt": {
      "title": "My power has been three my whole life. Tonight it says | FLOOR 100: EPISODE 2",
@@ -112,7 +94,7 @@
    }
   },
   "paused": "2026-12-07 09:17 UTC: YouTube did not accept the login. Connect YouTube again on the Mac, then run: python -m engine.cloud youtube on. YouTube said no (400) at https://oauth2.googleapis.com/token: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
-  "login_checked": "2026-12-18T02:48:38Z",
+  "login_checked": "2026-12-18T03:19:58Z",
   "gave_up": {
    "floor-100-one-seat-short-p1": {
     "at": "2026-12-15T01:11:19Z",
@@ -136,6 +118,10 @@
    },
    "the-borrowed-stairs-p3": {
     "at": "2026-12-15T01:11:19Z",
+    "error": "waited more than 3 days for YouTube; too old to copy now"
+   },
+   "climb-ep1-p1": {
+    "at": "2026-12-18T03:19:58Z",
     "error": "waited more than 3 days for YouTube; too old to copy now"
    }
   }
