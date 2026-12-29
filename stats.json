@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:02:30Z",
+ "updated": "2026-12-29T10:04:43Z",
  "channel": "floor100",
  "instagram": {
   "username": "floor100.story",
@@ -295,13 +295,6 @@
   "YouTube numbers could not be read this hour."
  ],
  "history": [
-  {
-   "t": "2026-12-01T07:40:38Z",
-   "followers": 1,
-   "subscribers": 2,
-   "yt_views": 152,
-   "ig_likes": 10
-  },
   {
    "t": "2026-12-01T08:41:54Z",
    "followers": 1,
@@ -3790,6 +3783,13 @@
   },
   {
    "t": "2026-12-29T09:02:30Z",
+   "followers": 2,
+   "subscribers": 4,
+   "yt_views": 2155,
+   "ig_likes": 64
+  },
+  {
+   "t": "2026-12-29T10:04:43Z",
    "followers": 2,
    "subscribers": 4,
    "yt_views": 2155,
